@@ -1,0 +1,1 @@
+game:GetService("ReplicatedStorage").Assets.Gear.gravity.Parent = game:GetService("Players").LocalPlayer.Backpack
